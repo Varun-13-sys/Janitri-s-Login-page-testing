@@ -47,11 +47,6 @@
 
 ---
 
-## 🏁 Next Steps
-- Add more test cases for valid login, logout, and other features.
-- Integrate into CI/CD pipeline (Jenkins, GitHub Actions, etc.).
-- Add reporting using **Extent Reports** or **Allure Reports**.
-"""
 
 # Save to file
 readme_path = "/mnt/data/README.md"
